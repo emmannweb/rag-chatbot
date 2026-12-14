@@ -13,7 +13,7 @@ using RagSystem.Infrastructure.Persistence;
 namespace RagSystem.Infrastructure.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20261214130854_InitialCreate")]
+    [Migration("20261214215617_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
