@@ -1,0 +1,6 @@
+.vscode
+pgvectoradmin_data
+postgres_vector
+.editorconfig
+/src/bin/
+/src/obj/

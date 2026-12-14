@@ -2,4 +2,5 @@
 pgvectoradmin_data
 postgres_vector
 .editorconfig
-RagSystem/src/RagSystem.Infrastructure/Migations
+**/bin/
+**/obj/

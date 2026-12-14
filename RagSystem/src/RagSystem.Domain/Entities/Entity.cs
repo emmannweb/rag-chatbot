@@ -16,6 +16,7 @@ public abstract class Entity<TId> where TId : notnull
   /// Data e hora da última atualização do registro
   /// </summary>
   public DateTime? UpdatedAt { get; protected set; }
+
   protected Entity() { }
 
   protected Entity(TId id)
