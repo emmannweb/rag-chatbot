@@ -156,6 +156,18 @@ dotnet restore
 dotnet build
 ```
 
+### Apply database migrations
+
+From the `RagSystem/` directory (the directory containing `RagSystem.sln`), apply pending EF Core migrations to the configured database:
+
+```bash
+dotnet ef database update \
+  --project src/RagSystem.Infrastructure \
+  --startup-project src/RagSystem.Presentation
+```
+
+Ensure PostgreSQL is running and the connection string is configured before running the command.
+
 ### Run the stack with Docker
 
 ```bash
